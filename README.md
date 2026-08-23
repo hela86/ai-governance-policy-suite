@@ -6,11 +6,11 @@ All content is illustrative. It is written around a fictional financial services
 
 ## What is in here
 
-- **AI Acceptable Use Policy** ([PDF](http://AI-Acceptable-Use-Policy-v1.0.pdf)) \- the rules for how every employee may use AI at work: approved tools, data classification, prohibited uses, human review, disclosure, and training.  
-- **AI Vendor Risk Assessment Policy** ([PDF](http://AI-Vendor-Risk-Assessment-Policy-v1.0.pdf)) \- how third-party AI is assessed before adoption and monitored after, with a due diligence questionnaire and required contract clauses.  
-- **AI Incident Response Plan** ([PDF](http://AI-Incident-Response-Plan-v1.0.pdf)) \- AI-specific incident categories, a severity and escalation scale, containment steps, and communication templates.  
-- **Executive Briefing** ([PDF](http://Executive-Briefing-AI-Risk-v1.0.pdf)) \- a single page for a CFO or board member: the opportunity, the risk, the proposal, the investment, and the ask.  
-- **Policy Hierarchy Diagram** ([PNG](http://AI-Governance-Policy-Hierarchy.png) · [PDF](http://AI-Governance-Policy-Hierarchy.pdf)) \- how the three policies sit under the governance committee and above the standards and procedures that implement them.
+- **AI Acceptable Use Policy** ([PDF](AI-Acceptable-Use-Policy-v1.0.pdf)) \- the rules for how every employee may use AI at work: approved tools, data classification, prohibited uses, human review, disclosure, and training.  
+- **AI Vendor Risk Assessment Policy** ([PDF](AI-Vendor-Risk-Assessment-Policy-v1.0.pdf)) \- how third-party AI is assessed before adoption and monitored after, with a due diligence questionnaire and required contract clauses.  
+- **AI Incident Response Plan** ([PDF](AI-Incident-Response-Plan-v1.0.pdf)) \- AI-specific incident categories, a severity and escalation scale, containment steps, and communication templates.  
+- **Executive Briefing** ([PDF](Executive-Briefing-AI-Risk-v1.0.pdf)) \- a single page for a CFO or board member: the opportunity, the risk, the proposal, the investment, and the ask.  
+- **Policy Hierarchy Diagram** ([PNG](AI-Governance-Policy-Hierarchy.png) · [PDF](AI-Governance-Policy-Hierarchy.pdf)) \- how the three policies sit under the governance committee and above the standards and procedures that implement them.
 
 ## How the documents relate
 ![Policy hierarchy diagram](AI-Governance-Policy-Hierarchy.png)
