@@ -13,8 +13,11 @@ All content is illustrative. It is written around a fictional financial services
 - **Policy Hierarchy Diagram** ([PNG](http://AI-Governance-Policy-Hierarchy.png) · [PDF](http://AI-Governance-Policy-Hierarchy.pdf)) \- how the three policies sit under the governance committee and above the standards and procedures that implement them.
 
 ## How the documents relate
+![Policy hierarchy diagram](AI-Governance-Policy-Hierarchy.png)
+
 
 The governance committee owns the program. The Acceptable Use Policy is the umbrella that applies to everyone, with the Vendor Risk Assessment Policy and Incident Response Plan handling their specific areas beneath it. The standards and procedures layer, including the risk assessment workbook, the vendor questionnaire, and the incident runbooks, is how the policies are carried out day-to-day. The diagram lays this out on one page.
+
 
 ## Frameworks referenced
 
